@@ -38,5 +38,25 @@
   "zip": "20261230_120315_CASERÍO_COROZAL_I.zip",
   "clave": "caserio corozal i|dolores|peten",
   "version": 1
+ },
+ {
+  "id": "20261230121848",
+  "fecha": "2026-12-30 12:18",
+  "usuario": "diegoroque",
+  "nombre": "Diego Roque",
+  "comunidad": "CASERÍO COROZAL I",
+  "municipio": "DOLORES",
+  "departamento": "PETÉN",
+  "region": "VIII",
+  "km_media": 0.0,
+  "km_media_baja": 0.141,
+  "km_baja": 0.221,
+  "hogares": 8,
+  "inundacion": "ALTO",
+  "deslizamientos": "ALTO",
+  "exposicion": "Exposición ALTA",
+  "zip": "20261230_121848_CASERÍO_COROZAL_I.zip",
+  "clave": "caserio corozal i|dolores|peten",
+  "version": 2
  }
 ]
