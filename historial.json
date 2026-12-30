@@ -1,0 +1,22 @@
+[
+ {
+  "id": "20261230115117",
+  "fecha": "2026-12-30 11:51",
+  "usuario": "diegoroque",
+  "nombre": "Diego Roque",
+  "comunidad": "ALDEA CHICHIPATE",
+  "municipio": "LA UNIÓN",
+  "departamento": "ZACAPA",
+  "region": "III",
+  "km_media": 0.772,
+  "km_media_baja": 0.639,
+  "km_baja": 0.654,
+  "hogares": 31,
+  "inundacion": "BAJO",
+  "deslizamientos": "BAJO",
+  "exposicion": "Exposición ALTA",
+  "zip": "20261230_115117_ALDEA_CHICHIPATE.zip",
+  "clave": "aldea chichipate|la union|zacapa",
+  "version": 1
+ }
+]
