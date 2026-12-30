@@ -58,5 +58,25 @@
   "zip": "20261230_121848_CASERÍO_COROZAL_I.zip",
   "clave": "caserio corozal i|dolores|peten",
   "version": 2
+ },
+ {
+  "id": "20261230122420",
+  "fecha": "2026-12-30 12:24",
+  "usuario": "diegoroque",
+  "nombre": "Diego Roque",
+  "comunidad": "ALDEA EL COROZO",
+  "municipio": "SANTA CRUZ BARILLAS",
+  "departamento": "HUEHUETENANGO",
+  "region": "VII",
+  "km_media": 4.247,
+  "km_media_baja": 0.924,
+  "km_baja": 1.049,
+  "hogares": 115,
+  "inundacion": "BAJO",
+  "deslizamientos": "BAJO",
+  "exposicion": "Exposición BAJA",
+  "zip": "20261230_122420_ALDEA_EL_COROZO.zip",
+  "clave": "aldea el corozo|santa cruz barillas|huehuetenango",
+  "version": 1
  }
 ]
