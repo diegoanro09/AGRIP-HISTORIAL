@@ -78,5 +78,25 @@
   "zip": "20261230_122420_ALDEA_EL_COROZO.zip",
   "clave": "aldea el corozo|santa cruz barillas|huehuetenango",
   "version": 1
+ },
+ {
+  "id": "20261230124219",
+  "fecha": "2026-12-30 12:42",
+  "usuario": "daphneherrarte",
+  "nombre": "Daphne Herrarte",
+  "comunidad": "TZE HUITZ DEL CASERÍO RÍO OCHO GRANDE, ALDEA MASH",
+  "municipio": "TODOS SANTOS CUCHUMATÁN",
+  "departamento": "HUEHUETENANGO",
+  "region": "VII",
+  "km_media": 1.798,
+  "km_media_baja": 0.183,
+  "km_baja": 0.187,
+  "hogares": 9,
+  "inundacion": "BAJO",
+  "deslizamientos": "BAJO",
+  "exposicion": "Exposición ALTA",
+  "zip": "20261230_124219_TZE_HUITZ_DEL_CASERÍO_RÍO_OCHO_GRANDE__ALDEA_MASH.zip",
+  "clave": "tze huitz del caserio rio ocho grande, aldea mash|todos santos cuchumatan|huehuetenango",
+  "version": 1
  }
 ]
